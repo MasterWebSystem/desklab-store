@@ -1,0 +1,227 @@
+import type { Product } from '../types/product';
+
+export const products: Product[] = [
+  {
+    id: 'keychron-q1',
+    title: 'Механическая клавиатура Keychron Q1 Pro',
+    category: 'keyboards',
+    shortDesc: 'Алюминиевый корпус CNC, беспроводной режим QMK/VIA, свитч Banana.',
+    description:
+      'Кастомная механическая клавиатура формата 75% с цельнофрезерованным алюминиевым корпусом, двойной шумоизоляцией и поддержкой горячей замены свитчей (Hot-Swap).',
+    basePrice: 18900,
+    rating: 4.9,
+    inStock: true,
+    badge: 'Хит продаж',
+    image: 'https://yandex.net',
+    specs: {
+      Формфактор: '75% (82 клавиши)',
+      Подключение: 'Bluetooth 5.1 / USB-C',
+      Корпус: 'Анодированный алюминий 6063',
+      Вес: '1736 г',
+    },
+    variants: [
+      {
+        id: 'carbon',
+        name: 'Carbon Black',
+        hex: '#18181b',
+        priceDelta: 0,
+        image: 'https://optim.tildacdn.com/stor6137-6665-4635-b934-333864633334/-/format/webp/18476412.jpg.webp',
+      },
+      {
+        id: 'silver',
+        name: 'Gradient Grey',
+        hex: '#a1a1aa',
+        priceDelta: 500,
+        image: 'https://optim.tildacdn.com/stor3433-3865-4162-b938-633036663933/-/format/webp/9649d7724f561a56cab5506a4fafb477.jpg.webp',
+      },
+      {
+        id: 'white',
+        name: 'Shell White',
+        hex: '#f4f4f5',
+        priceDelta: 1000,
+        image: 'https://andpro.ru/upload/iblock/6f8/k84870ncm12kznxq2s0y795ef9plg9hq/60f407f3_f6aa_11f0_970c_6cb31103f52c_e05eae57_f6b7_11f0_970c_6cb31103f52c.jpg',
+      },
+    ],
+  },
+  {
+    id: 'benq-screenbar',
+    title: 'Лампа для монитора BenQ ScreenBar Halo',
+    category: 'lighting',
+    shortDesc: 'Асимметричная оптика без бликов на экране и беспроводной контроллер.',
+    description:
+      'Профессиональная подсветка рабочего места с фоновой LED-панелью и беспроводной шайбой регулировки цветовой температуры от 2700K до 6500K.',
+    basePrice: 14500,
+    rating: 4.8,
+    inStock: true,
+    badge: 'Выбор дизайнеров',
+    image: 'https://unsplash.com',
+    specs: {
+      Яркость: '500 люкс в центре',
+      Температура: '2700K – 6500K (CRI > 95)',
+      Питание: 'USB-A 5V / 1.5A',
+      Управление: 'Беспроводной диммер',
+    },
+    variants: [
+      {
+        id: 'space-grey',
+        name: 'Space Grey',
+        hex: '#3f3f46',
+        priceDelta: 0,
+        image: 'https://m.chodo.ru/userfiles/images/photogalleries/14384_1/1651663212_2_788530-679x644.jpeg',
+    
+      },
+      {
+        id: 'matte-black',
+        name: 'Matte Black',
+        hex: '#09090b',
+        priceDelta: 800,
+        image: 'https://media.dobuy.ru/uploads/blobs/0b/0b7622995b4dc0086faed173ef037e8c79c3531fe07548aaf708b866bc2c6a39_large.webp',
+      },
+    ],
+  },
+  {
+    id: 'sony-xm5',
+    title: 'Наушники Sony WH-1000XM5 Studio',
+    category: 'audio',
+    shortDesc: 'Активное шумоподавление с 8 микрофонами и 30 часов автономной работы.',
+    description:
+      'Полноразмерные беспроводные наушники с двумя процессорами шумоподавления, поддержкой кодека LDAC и сверхлегким оголовьем для работы в опенспейсе.',
+    basePrice: 32900,
+    rating: 4.9,
+    inStock: true,
+    image: 'https://unsplash.com',
+    specs: {
+      Автономность: 'До 30 часов с ANC',
+      Кодеки: 'LDAC, AAC, SBC',
+      Вес: '250 г',
+      Зарядка: '3 мин = 3 часа работы',
+    },
+    variants: [
+      {
+        id: 'black',
+        name: 'Midnight Black',
+        hex: '#18181b',
+        priceDelta: 0,
+        image: 'https://nistone.ru/image/cache/catalog/naushniki_sony/wh-1000xm5/sony_wh_1000xm5_black-500x500.png',
+      },
+      {
+        id: 'platinum',
+        name: 'Platinum Silver',
+        hex: '#d4d4d8',
+        priceDelta: 0,
+        image: 'https://nistone.ru/image/cache/catalog/naushniki_sony/wh-1000xm5/sony_wh_1000xm5_silver-500x500.png',
+      },
+      {
+        id: 'blue',
+        name: 'Midnight Blue',
+        hex: '#1e3a8a',
+        priceDelta: 1200,
+        image: 'https://nistone.ru/image/cache/catalog/naushniki_sony/wh-1000xm5/sony_wh_1000xm5_blue_kupit-500x500.png',
+      },
+    ],
+  },
+  {
+    id: 'mx-master-3s',
+    title: 'Мышь Logitech MX Master 3S Performance',
+    category: 'accessories',
+    shortDesc: 'Бесшумные клики, сенсор 8000 DPI на стекле и колесо MagSpeed.',
+    description:
+      'Эталонная эргономичная мышь для разработчиков и дизайнеров с горизонтальной прокруткой таймлайнов и мгновенным переключением между 3 устройствами.',
+    basePrice: 10900,
+    rating: 4.9,
+    inStock: true,
+    badge: 'Топ рейтинг',
+    image: 'https://unsplash.com',
+    specs: {
+      Сенсор: 'Darkfield 8000 DPI',
+      Прокрутка: 'Электромагнитная MagSpeed',
+      Кнопки: '7 программируемых кнопок',
+      Зарядка: 'USB-C (до 70 дней)',
+    },
+    variants: [
+      {
+        id: 'graphite',
+        name: 'Graphite',
+        hex: '#27272a',
+        priceDelta: 0,
+        image: 'https://ir.ozone.ru/s3/multimedia-1-3/7588775379.jpg',
+      },
+      {
+        id: 'pale-grey',
+        name: 'Pale Grey',
+        hex: '#e4e4e7',
+        priceDelta: 400,
+        image: 'https://cdn.samsungstore.ru/iblock/aa0/aa07549405b980f80b2ac0d0f5909102/8256efd3aceb2e7641da9ae7bd446135.jpg',
+      },
+    ],
+  },
+  {
+    id: 'audioengine-a2',
+    title: 'Настольные мониторы Audioengine A2+ Wireless',
+    category: 'audio',
+    shortDesc: 'Компактная студийная акустика со встроенным ЦАП и кевларовыми вуферами.',
+    description:
+      'Миниатюрные активные колонки ручной сборки для рабочего стола. Подключаются по USB напрямую к ПК без внешней звуковой карты или по aptX Bluetooth.',
+    basePrice: 28500,
+    rating: 4.7,
+    inStock: false,
+    image: 'https://unsplash.com',
+    specs: {
+      Мощность: '60 Вт пиковая (класс AB)',
+      Входы: 'USB-DAC, Bluetooth aptX, RCA',
+      Габариты: '152 × 102 × 133 мм',
+      Материалы: 'МДФ с рояльным лаком',
+    },
+    variants: [
+      {
+        id: 'satin-black',
+        name: 'Satin Black',
+        hex: '#18181b',
+        priceDelta: 0,
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8U4KX64P-q7dM86YY4-lqMp3oLHTyLtKfTb6TJ3tUuw&s',
+      },
+      {
+        id: 'gloss-white',
+        name: 'Gloss White',
+        hex: '#ffffff',
+        priceDelta: 1000,
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGLOmUkvzi9bwFYUs8AIj8ga-6wLY3c7WvtYU7YsonQ&s',
+      },
+    ],
+  },
+  {
+    id: 'deskmat-wool',
+    title: 'Войлочный дескмат Grovemade Wool Pad',
+    category: 'accessories',
+    shortDesc: 'Натуральный мериносовый войлок 3 мм и основание из пробкового дерева.',
+    description:
+      'Организует пространство на рабочем столе, гасит вибрации клавиатуры и не скользит благодаря подложке из натуральной португальской пробки.',
+    basePrice: 5400,
+    rating: 4.8,
+    inStock: true,
+    image: 'https://unsplash.com',
+    specs: {
+      Размер: '900 × 300 × 3 мм',
+      Материал: '100% шерсть мериноса',
+      Основа: 'Натуральная пробка',
+      Уход: 'Сухая чистка',
+    },
+    variants: [
+      {
+        id: 'dark-grey',
+        name: 'Charcoal',
+        hex: '#3f3f46',
+        priceDelta: 0,
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS49etr_b7Aoy7NycKlLG2UwKOtd0URQa7gloPFsYP-0EVPzISke3tt0FKT&s=10',
+      },
+      {
+        id: 'light-grey',
+        name: 'Light Heather',
+        hex: '#d4d4d8',
+        priceDelta: 0,
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC5i4WjgAMjNficSvWtEDrVTMjMXTr-yRePIxnzyakz8_m9QOHu1w7jagV&s=10',
+      },
+    ],
+  },
+];
+

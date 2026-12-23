@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    @apply overflow-x-hidden bg-zinc-50 text-zinc-900 antialiased selection:bg-zinc-900 selection:text-white;
+    scroll-behavior: smooth;
+  }
+}
+
